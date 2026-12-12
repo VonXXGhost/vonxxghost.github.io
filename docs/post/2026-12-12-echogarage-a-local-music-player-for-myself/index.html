@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <meta property="og:site_name" content="V-ISLAND">
+    <meta property="og:type" content="article">
+
+    
+    <meta property="og:image" content="https://vonxxghost.xyz//img/home-bg.jpg">
+    <meta property="twitter:image" content="https://vonxxghost.xyz//img/home-bg.jpg" />
+    
+
+    
+    <meta name="title" content="EchoGarage —— A local music player for myself" />
+    <meta property="og:title" content="EchoGarage —— A local music player for myself" />
+    <meta property="twitter:title" content="EchoGarage —— A local music player for myself" />
+    
+
+    
+    <meta name="description" content="VonXXGhostのつぶやき">
+    <meta property="og:description" content="VonXXGhostのつぶやき" />
+    <meta property="twitter:description" content="VonXXGhostのつぶやき" />
+    
+
+    
+    <meta property="twitter:card" content="summary" />
+    
+    
+
+    <meta name="keyword"  content="">
+    <link rel="shortcut icon" href="/img/favicon.ico">
+
+    <title>EchoGarage —— A local music player for myself | VonXXGhost Blog</title>
+
+    <link rel="canonical" href="/post/2026-12-12-echogarage-a-local-music-player-for-myself/">
+
+    
+    
+    
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+
+    
+    <link rel="stylesheet" href="/css/hugo-theme-cleanwhite.min.css">
+
+    
+    <link rel="stylesheet" href="/css/zanshang.css">
+
+    
+    <link href="https://cdn.jsdelivr.net/gh/FortAwesome/Font-Awesome@5.15.1/css/all.css" rel="stylesheet" type="text/css">
+
+    
+    
+
+    
+    <script src="/js/jquery.min.js"></script>
+
+    
+    <script src="/js/bootstrap.min.js"></script>
+
+    
+    <script src="/js/hux-blog.min.js"></script>
+
+    
+    
+
+</head>
+
+
+
+
+<nav class="navbar navbar-default navbar-custom navbar-fixed-top">
+
+    <div class="container-fluid">
+        
+        <div class="navbar-header page-scroll">
+            <button type="button" class="navbar-toggle">
+                <span class="sr-only">Toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <a class="navbar-brand" href="/">V-ISLAND</a>
+        </div>
+
+        
+        
+        <div id="huxblog_navbar">
+            <div class="navbar-collapse">
+                <ul class="nav navbar-nav navbar-right">
+                    <li>
+                        <a href="/">All Posts</a>
+                    </li>
+                    
+                    
+		    
+                        <li><a href="/top/works/">WORKS</a></li>
+                    
+                        <li><a href="/top/about/">ABOUT</a></li>
+                    
+
+                    
+                </ul>
+            </div>
+        </div>
+        
+    </div>
+    
+</nav>
+<script>
+    
+    
+    
+    var $body   = document.body;
+    var $toggle = document.querySelector('.navbar-toggle');
+    var $navbar = document.querySelector('#huxblog_navbar');
+    var $collapse = document.querySelector('.navbar-collapse');
+
+    $toggle.addEventListener('click', handleMagic)
+    function handleMagic(e){
+        if ($navbar.className.indexOf('in') > 0) {
+        
+            $navbar.className = " ";
+            
+            setTimeout(function(){
+                
+                if($navbar.className.indexOf('in') < 0) {
+                    $collapse.style.height = "0px"
+                }
+            },400)
+        }else{
+        
+            $collapse.style.height = "auto"
+            $navbar.className += " in";
+        }
+    }
+</script>
+
+
+
+
+<style type="text/css">
+    header.intro-header {
+        background-image: url('/img/home-bg.jpg')
+    }
+</style>
+
+<header class="intro-header" >
+
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                <div class="post-heading">
+                    <div class="tags">
+                        
+                        <a class="tag" href="/tags/%E9%9F%B3%E4%B9%90" title="音乐">
+                            音乐
+                        </a>
+                        
+                    </div>
+                    <h1>EchoGarage —— A local music player for myself</h1>
+                    <h2 class="subheading"></h2>
+                    <span class="meta">
+                        
+                            Posted by 
+                            
+                                    V-ISLAND
+                             
+                            on 
+                            Saturday, December 12, 2026
+                            
+                            
+                            
+                            
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+
+
+
+<article>
+    <div class="container">
+        <div class="row">
+
+            
+            <div class="
+                col-lg-8 col-lg-offset-2
+                col-md-10 col-md-offset-1
+                post-container">
+
+                
+                <p>约三年前，我写过一篇有关<a href="/post/2024-01-24-%E6%9C%80%E8%BF%91%E5%87%A0%E4%B8%AA%E6%9C%88%E6%8A%98%E8%85%BE%E9%9F%B3%E4%B9%90%E6%96%87%E4%BB%B6mp3aac%E7%9A%84%E4%B8%80%E4%BA%9B%E8%AE%B0%E5%BD%95/">有损音乐文件格式折腾的文章</a>；自那以后，本地的曲库保持着稳定的增长速度，到今天曲目数量已经超过 8000、体积已接近 100G 了。自然，这同时伴随着本地播放器的使用，PC 的 foobar2000、安卓的 Poweramp，它们在各自的领域都有资格被称为最好的音乐播放器，都是我此前音乐生活中不可或缺的软件，不过这不代表我对它们没有任何不满。至少在 PC 上，功能齐全的 fb2k 对我来说稍微有些过重了，与此同时又有很多我想要的功能集成不进来，比如说 Mp3tag 那些强大的标签管理能力。</p>
+<p>恰逢 2026 年，vibe coding 迎来全民化的趋势，每一个人现在都可以用不高的成本、极短的时间、不需要过多专业知识就能做出一款像模像样的软件。我觉得这正是最好的时机，去实现一个完全迎合自己使用习惯的音乐播放器——所以我们现在位于这里。经过一个月的开发迭代，我心中想要的完美播放器已经近乎成型，我花了几分钟思考最后将它命名为「EchoGarage」，「Echo」是我比较喜欢的一个跟声音音乐有关的词语；「Garage」则源于我最喜欢的音乐流派 UK Garage。</p>
+<p>「EchoGarage」参考了所有我日常使用的音乐相关软件，fb2k（foobox）是整个软件的蓝本，在此之上混入源自 Poweramp、Mp3tag、rekordbox 等的功能灵感，所以我不会认为这是一款多“创新”的播放器，不过它绝对是一款有趣的播放器，并且至少对我来说，它很实用。这篇 blog 正是要介绍我为它都集成了哪些特色功能，或许正在读这篇 blog 的你也会对此感兴趣。我认为在AI时代，不强依赖云服务商的本地软件一定会走向每个人自己开发、自己定制功能的方向，所以如果你对这款播放器的形态感兴趣，却又觉得不能满足自己的需求，不妨 fork 一份，再借助 AI 的力量去做修改呢？在本软件的开发中，我一行代码都没写过，甚至几乎没怎么看过，因此我相信你即便没有编程背景也可以做到。</p>
+<p>该进入正文了，我知道写得太啰嗦也没人看所以尽量就简吧。下载请到 <a href="https://github.com/VonXXGhost/EchoGarage/releases">Github</a>。</p>
+<h3 id="媒体库播放列表">媒体库/播放列表</h3>
+<ul>
+<li><strong>媒体库</strong>：添加目录，自动监听文件变化</li>
+<li><strong>普通/智能播放列表</strong>：可以编写组合条件自动从媒体库中过滤出智能播放列表，也是自动监听变化</li>
+<li><strong>分组</strong>：按“专辑”或“专辑艺术家”排序时支持按专辑分组；即使隐藏了这两列，分组标题依然会展示专辑信息，整张专辑的封面也会合并显示在左侧。</li>
+<li><strong>次要信息</strong>：每一栏都可以设置小字的次要信息显示，支持组合显示，对于不用来排序又想在列表看到的标签很有用。我的习惯是标题下显示流派、艺术家下显示作曲、时长下显示采样率+码率，显示信息密度足够高又不显得拥挤。</li>
+<li><strong>布局预设</strong>：每个播放列表都可使用不同的布局，布局本身也可保存为预设，方便快速套用到新列表。</li>
+</ul>
+<p>截图这套画面布局基本是照抄我最常用的 fb2k 方案的。</p>
+<p>
+  <img src="/imgs/2026-12-12-EchoGarage%20A%20local%20music%20player%20for%20myself/PixPin_2026-12-12_19-10-19.jpg" alt="PixPin_2026-12-12_19-10-19.jpg">
+
+
+
+  <img src="/imgs/2026-12-12-EchoGarage%20A%20local%20music%20player%20for%20myself/PixPin_2026-12-12_19-11-34.jpg" alt="PixPin_2026-12-12_19-11-34.jpg">
+
+</p>
+<h3 id="可视化正在播放">可视化/正在播放</h3>
+<ul>
+<li><strong>三频波形图进度条</strong>：默认是普通的直线进度条，通过左侧按钮可切换为波形图进度条。通过波形图便能快速了解歌曲结构，可以更准确地进行段落跳转</li>
+<li><strong>分段频谱可视化</strong>：在播放列表右侧和正在播放页都有显示，很多参数可调</li>
+<li><strong>封面显示</strong>：正在播放页会根据封面主色调，在背景渲染出同色系的柔光效果</li>
+<li><strong>主题</strong>：内置了几种颜色主题，浅色、深色都有</li>
+</ul>
+<p>可视化想过能否直接接入 MiniMeters，最后还是觉得频谱图最好就暂时没做其他了。</p>
+<p>
+  <img src="/imgs/2026-12-12-EchoGarage%20A%20local%20music%20player%20for%20myself/PixPin_2026-12-12_19-10-33.jpg" alt="PixPin_2026-12-12_19-10-33.jpg">
+
+</p>
+<h3 id="标签管理">标签管理</h3>
+<ul>
+<li><strong>流派字典</strong>：自己定义流派字典，更贴合自己的流派命名习惯，兼容单歌曲多流派的情况（逗号分隔）</li>
+<li><strong>封面匹配和转换</strong>：没有内嵌封面时，可按规则快速匹配同目录下的封面图并嵌入；保存标签时默认勾选封面压缩，在保证画质的前提下缩小过大的图片——无论新选图片还是原有的内嵌封面都会生效（压缩后没变小则保留原图）</li>
+<li><strong>Web 搜索标签信息</strong>：搜索流媒体的标签并应用到本地文件，目前只接入了 Apple Music 日区。默认按音轨号自动匹配远程与本地曲目，也可手动拖拽调整。如今流媒体的标签往往会带上作曲等信息，会比普通的 DL 资源信息更丰富。</li>
+<li><strong>快捷规范化</strong>：通过正则表达式预定义标签处理逻辑，快速应用。比如结合前一点，快速去除 Apple Music 的专辑 EP、Single 标识后缀。</li>
+<li><strong>BPM 测量</strong>：集成 Beat This! BPM 测量模型，支持分段变速检测、手动调整、写入文件标签等</li>
+</ul>
+<p>标签相关工作流是促使我去做本软件的主要动力，因为自己下的歌来源很多，各自的标签内容和格式都不统一，每次都在 fb2k（听+转码） 和 Mp3tag 之间切换实在是太累了……</p>
+<p>
+  <img src="/imgs/2026-12-12-EchoGarage%20A%20local%20music%20player%20for%20myself/PixPin_2026-12-12_19-11-03.jpg" alt="PixPin_2026-12-12_19-11-03.jpg">
+
+
+
+  <img src="/imgs/2026-12-12-EchoGarage%20A%20local%20music%20player%20for%20myself/websearch.jpg" alt="websearch.jpg">
+
+
+
+  <img src="/imgs/2026-12-12-EchoGarage%20A%20local%20music%20player%20for%20myself/PixPin_2026-12-12_19-42-52.jpg" alt="PixPin_2026-12-12_19-42-52.jpg">
+
+</p>
+<h3 id="音频播放">音频播放</h3>
+<ul>
+<li><strong>WASAPI 独占模式</strong>：更好的音质支持，懂的都懂，当然也支持共享模式切换。设置里支持为独占模式进行单独的音量上限调整，避免共享 - 独占的切换造成过大的音量差。</li>
+<li><strong>输出设备记忆</strong>：后台监听音频端点变动，拔掉外接 DAC 自动回退默认设备，重新插回后自动切回偏好的输出设备。另外还会根据设备记忆各自的音量设置。顺便音量曲线是对数算法。</li>
+<li><strong>格式转换</strong>：内置 mp3、aac (NeroAAC)、flac、wav 几种格式的转换</li>
+<li><strong>响度计算/调整</strong>：可计算 LUFS、True Peak 等响度信息，也支持一键调整歌曲响度，在不造成削波失真的前提下尽可能让歌曲响度朝着目标响度下降或上升（有些 Hi-Res 源的响度实在是太小了，虽然我知道这样才是正确的做法但毕竟曲库全体响度保持一致才是更重要的）。</li>
+<li><strong>播放音频管线分析</strong>：在正在播放页可以观察音频从源文件到输出到设备为止的管线处理过程，方便判断哪些地方可能产生了信号再处理而导致音质降低。</li>
+</ul>
+<p>音乐播放器一定要能听歌。</p>
+<p>
+  <img src="/imgs/2026-12-12-EchoGarage%20A%20local%20music%20player%20for%20myself/PixPin_2026-12-12_19-14-15.jpg" alt="PixPin_2026-12-12_19-14-15.jpg">
+
+
+
+  <img src="/imgs/2026-12-12-EchoGarage%20A%20local%20music%20player%20for%20myself/PixPin_2026-12-12_19-40-05.jpg" alt="PixPin_2026-12-12_19-40-05.jpg">
+
+</p>
+<h3 id="其他">其他</h3>
+<ul>
+<li><strong>便携版设定</strong>：软件以便携版为前提开发，配置文件以单 json 的形式存储，各种缓存独立存储，方便多设备配置导出导入，fb2k 在这一点就做得很差。</li>
+<li><strong>文件信息优先</strong>：对于歌曲相关信息，软件自身不会存储缓存性质以外的数据，比如歌曲评分之类的，这主要也是因为我想做到多端不同软件的数据同步。</li>
+<li><strong>性能</strong>：启动速度、渲染效率、操作响应等都是我很看重的部分，尽力做得比较好了。不知道为什么我的 fb2k 经常启动要个十几秒，实在难顶。</li>
+</ul>
+<p>其他像歌词之类的常见功能，没做就是基本上因为我用不上，为了保持软件精简而故意舍弃了。不过未来还是会随着实际使用体验和新想法继续加功能的，比如最近在推特乐曲派圈子里很火的 <a href="https://chordtube.net/">ChordTube</a> 和弦分析，现在就很眼红，只是技术条件还不够……</p>
+<p>「EchoGarage」V1.0.0 版本 90% 以上的开发由 <em>DeepSeek V4.1 Flash 1017</em> 完成，由 <em>Gemini 4 Hydrogen/Neon</em> 辅助一些视觉设计和性能优化。</p>
+
+                
+
+                <hr>
+                <ul class="pager">
+                    
+                    <li class="previous">
+                        <a href="/post/2026-09-29-%E5%8F%AF%E8%A7%81%E7%9A%84%E4%B8%8E%E4%B8%8D%E5%8F%AF%E8%A7%81%E7%9A%84-%E5%86%8D%E8%A7%81%E8%8F%88%E8%8F%88%E8%AE%BA/" data-toggle="tooltip" data-placement="top" title="可见的与不可见的：《再见菈菈》论">&larr;
+                            Previous Post</a>
+                    </li>
+                    
+                    
+                </ul>
+                
+            </div>
+
+            
+            
+            <div class="
+                col-lg-2 col-lg-offset-0
+                visible-lg-block
+                sidebar-container
+                catalog-container">
+                <div class="side-catalog">
+                    <hr class="hidden-sm hidden-xs">
+                    <h5>
+                        <a class="catalog-toggle" href="#">CATALOG</a>
+                    </h5>
+                    <ul class="catalog-body"></ul>
+                </div>
+            </div>
+            
+
+            
+            <div class="
+                col-lg-8 col-lg-offset-2
+                col-md-10 col-md-offset-1
+                sidebar-container">
+
+                
+                
+                <section>
+                    <hr class="hidden-sm hidden-xs">
+                    <h5><a href="/tags/">FEATURED TAGS</a></h5>
+                    <div class="tags">
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        <a href="/tags/%E4%BD%9C%E7%94%BB" title="作画">
+                            作画
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        <a href="/tags/%E5%8A%A8%E7%94%BB" title="动画">
+                            动画
+                        </a>
+                        
+                        
+                        
+                        <a href="/tags/%E6%8A%80%E6%9C%AF" title="技术">
+                            技术
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a href="/tags/%E6%9D%82%E8%B0%88" title="杂谈">
+                            杂谈
+                        </a>
+                        
+                        
+                        
+                        <a href="/tags/%E6%BC%94%E5%87%BA" title="演出">
+                            演出
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        
+                        
+                        <a href="/tags/%E8%B5%84%E6%96%99" title="资料">
+                            资料
+                        </a>
+                        
+                        
+                        
+                        
+                        
+                        <a href="/tags/%E9%87%8C%E7%A8%8B%E7%A2%91" title="里程碑">
+                            里程碑
+                        </a>
+                        
+                        
+                        
+                        <a href="/tags/%E9%9A%8F%E7%AC%94" title="随笔">
+                            随笔
+                        </a>
+                        
+                        
+                        
+                        <a href="/tags/%E9%9F%B3%E4%B9%90" title="音乐">
+                            音乐
+                        </a>
+                        
+                        
+                    </div>
+                </section>
+                
+
+                
+                
+            </div>
+        </div>
+    </div>
+</article>
+
+
+
+
+<footer>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                <ul class="list-inline text-center">                  
+                    
+                    <li>
+                        <a href="mailto:me#vonxxghost.xyz">
+                            <span class="fa-stack fa-lg">
+                                <i class="fas fa-circle fa-stack-2x"></i>
+                                <i class="fas fa-envelope fa-stack-1x fa-inverse"></i>
+                            </span>
+                        </a>
+                    </li>
+		           
+                    
+                    
+                    
+                    
+
+		            
+                    
+                    
+                    <li>
+                        <a target="_blank" href="https://github.com/VonXXGhost">
+                            <span class="fa-stack fa-lg">
+                                <i class="fas fa-circle fa-stack-2x"></i>
+                                <i class="fab fa-github fa-stack-1x fa-inverse"></i>
+                            </span>
+                        </a>
+                    </li>
+		            
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+            
+            
+            
+           
+                   <li>
+                       <a href='' rel="alternate" type="application/rss+xml" title="V-ISLAND" >
+                           <span class="fa-stack fa-lg">
+                               <i class="fas fa-circle fa-stack-2x"></i>
+                               <i class="fas fa-rss fa-stack-1x fa-inverse"></i>
+                           </span>
+                       </a>
+                   </li>
+            
+             </ul>
+		<p class="copyright text-muted">
+                    Copyright &copy; V-ISLAND 2026
+                    <br>
+                    <a href="https://themes.gohugo.io/hugo-theme-cleanwhite">CleanWhite Hugo Theme</a> by <a href="https://zhaohuabing.com">Huabing</a> |
+                    <iframe
+                        style="margin-left: 2px; margin-bottom:-5px;"
+                        frameborder="0" scrolling="0" width="100px" height="20px"
+                        src="https://ghbtns.com/github-btn.html?user=zhaohuabing&repo=hugo-theme-cleanwhite&type=star&count=true" >
+                    </iframe>
+                </p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+
+
+<script>
+    function loadAsync(u, c) {
+      var d = document, t = 'script',
+          o = d.createElement(t),
+          s = d.getElementsByTagName(t)[0];
+      o.src = u;
+      if (c) { o.addEventListener('load', function (e) { c(null, e); }, false); }
+      s.parentNode.insertBefore(o, s);
+    }
+</script>
+
+
+
+
+
+
+<script>
+    
+    if($('#tag_cloud').length !== 0){
+        loadAsync("/js/jquery.tagcloud.js",function(){
+            $.fn.tagcloud.defaults = {
+                
+                color: {start: '#bbbbee', end: '#0085a1'},
+            };
+            $('#tag_cloud a').tagcloud();
+        })
+    }
+</script>
+
+
+<script>
+    loadAsync("https://cdn.jsdelivr.net/npm/fastclick@1.0.6/lib/fastclick.min.js", function(){
+        var $nav = document.querySelector("nav");
+        if($nav) FastClick.attach($nav);
+    })
+</script>
+
+
+
+
+
+
+
+<script type="text/javascript">
+    function generateCatalog(selector) {
+
+        
+        
+        
+        
+            _containerSelector = 'div.post-container'
+        
+
+        
+        var P = $(_containerSelector), a, n, t, l, i, c;
+        a = P.find('h1,h2,h3,h4,h5,h6');
+
+        
+        $(selector).html('')
+
+        
+        a.each(function () {
+            n = $(this).prop('tagName').toLowerCase();
+            i = "#" + $(this).prop('id');
+            t = $(this).text();
+            c = $('<a href="' + i + '" rel="nofollow">' + t + '</a>');
+            l = $('<li class="' + n + '_nav"></li>').append(c);
+            $(selector).append(l);
+        });
+        return true;
+    }
+
+    generateCatalog(".catalog-body");
+
+    
+    $(".catalog-toggle").click((function (e) {
+        e.preventDefault();
+        $('.side-catalog').toggleClass("fold")
+    }))
+
+    
+
+
+    loadAsync("\/js\/jquery.nav.js", function () {
+        $('.catalog-body').onePageNav({
+            currentClass: "active",
+            changeHash: !1,
+            easing: "swing",
+            filter: "",
+            scrollSpeed: 700,
+            scrollOffset: 0,
+            scrollThreshold: .2,
+            begin: null,
+            end: null,
+            scrollChange: null,
+            padding: 80
+        });
+    });
+</script>
+
+
+
+
+
+</body>
+</html>

@@ -6,8 +6,15 @@
     <description>Recent content in Home on V-ISLAND</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 20 Apr 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://vonxxghost.xyz/categories/home/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>EchoGarage —— A local music player for myself</title>
+      <link>https://vonxxghost.xyz/post/2026-12-12-echogarage-a-local-music-player-for-myself/</link>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://vonxxghost.xyz/post/2026-12-12-echogarage-a-local-music-player-for-myself/</guid>
+      <description>&lt;p&gt;约三年前，我写过一篇有关&lt;a href=&#34;https://vonxxghost.xyz/post/2024-01-24-%E6%9C%80%E8%BF%91%E5%87%A0%E4%B8%AA%E6%9C%88%E6%8A%98%E8%85%BE%E9%9F%B3%E4%B9%90%E6%96%87%E4%BB%B6mp3aac%E7%9A%84%E4%B8%80%E4%BA%9B%E8%AE%B0%E5%BD%95/&#34;&gt;有损音乐文件格式折腾的文章&lt;/a&gt;；自那以后，本地的曲库保持着稳定的增长速度，到今天曲目数量已经超过 8000、体积已接近 100G 了。自然，这同时伴随着本地播放器的使用，PC 的 foobar2000、安卓的 Poweramp，它们在各自的领域都有资格被称为最好的音乐播放器，都是我此前音乐生活中不可或缺的软件，不过这不代表我对它们没有任何不满。至少在 PC 上，功能齐全的 fb2k 对我来说稍微有些过重了，与此同时又有很多我想要的功能集成不进来，比如说 Mp3tag 那些强大的标签管理能力。&lt;/p&gt;</description>
+    </item>
     <item>
       <title>我的哲学人格/立场</title>
       <link>https://vonxxghost.xyz/post/2026-04-20-%E6%88%91%E7%9A%84%E5%93%B2%E5%AD%A6%E4%BA%BA%E6%A0%BC%E7%AB%8B%E5%9C%BA/</link>
@@ -28,6 +35,13 @@
       <pubDate>Mon, 30 Dec 2024 00:00:00 +0000</pubDate>
       <guid>https://vonxxghost.xyz/post/2024-12-30-%E5%8F%88%E4%B8%80%E4%B8%AA%E8%99%9A%E6%97%A0%E7%9A%842024%E5%B9%B4/</guid>
       <description>&lt;p&gt;2024年转眼就结束了，年初时看的跨年直播总觉得仍然历历在目，侧面也说明了对自己来说今年确实是比较虚无、缺少变化的一年，虽然每年到最后似乎都差不多吧。今年的新番普遍不尽人意，也没有多少非常突出的单回，因此今年就放弃年十的挑选了，作为代替简单写写今年各方各面的个人回顾吧。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>最近几个月折腾音乐文件（mp3、aac）的一些记录</title>
+      <link>https://vonxxghost.xyz/post/2024-01-24-%E6%9C%80%E8%BF%91%E5%87%A0%E4%B8%AA%E6%9C%88%E6%8A%98%E8%85%BE%E9%9F%B3%E4%B9%90%E6%96%87%E4%BB%B6mp3aac%E7%9A%84%E4%B8%80%E4%BA%9B%E8%AE%B0%E5%BD%95/</link>
+      <pubDate>Wed, 24 Jan 2024 00:00:00 +0000</pubDate>
+      <guid>https://vonxxghost.xyz/post/2024-01-24-%E6%9C%80%E8%BF%91%E5%87%A0%E4%B8%AA%E6%9C%88%E6%8A%98%E8%85%BE%E9%9F%B3%E4%B9%90%E6%96%87%E4%BB%B6mp3aac%E7%9A%84%E4%B8%80%E4%BA%9B%E8%AE%B0%E5%BD%95/</guid>
+      <description>&lt;p&gt;作为一个在移动互联网兴起之前便常常混迹于各种论坛或BT分享站中寻找各类 ACG 资源下载的，不敢自称老至少不算年轻的网民，自打从家里有了电脑以来便一直有着维护本地曲库的习惯，每当在网络上什么地方听到对胃口的歌时，都会尽量想办法找到高音质 mp3 文件下回来存到电脑硬盘以及后来的各种移动设备当中。早年间还没有重视起版权和流媒体概念时，很多 mp3 都下载自酷我、网易云这些网络音乐软件，由于文件来源鱼龙混杂，假码率、假无损的情况非常常见，一个无损或 320k mp3 内部其实是 128k 质量并不奇怪。十多年以来我都没有太在意过这个问题，因为自己的设备水平一直以来都比较低端，听歌的频率也低，连无损都是两三年前才开始收的，直到现在上班听歌比较多和最近几个月对自己的音频设备进行了一波升级，与此同时找到了一些无损资源途径，我想现在正是直面这个老问题的最佳时机了——是时候对本地音源进行全面的音质检查升级了！&lt;/p&gt;</description>
     </item>
     <item>
       <title>一时兴起的人生回忆录</title>

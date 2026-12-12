@@ -2,19 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://vonxxghost.xyz/categories/anime/</loc>
-    <lastmod>2026-09-29T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://vonxxghost.xyz/categories/</loc>
-    <lastmod>2026-09-29T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://vonxxghost.xyz/post/2026-12-12-echogarage-a-local-music-player-for-myself/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://vonxxghost.xyz/categories/home/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://vonxxghost.xyz/post/</loc>
-    <lastmod>2026-09-29T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://vonxxghost.xyz/tags/</loc>
-    <lastmod>2026-09-29T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://vonxxghost.xyz/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://vonxxghost.xyz/tags/%E9%9F%B3%E4%B9%90/</loc>
+    <lastmod>2026-12-12T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://vonxxghost.xyz/categories/anime/</loc>
     <lastmod>2026-09-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://vonxxghost.xyz/tags/%E5%8A%A8%E7%94%BB/</loc>
@@ -25,9 +34,6 @@
   </url><url>
     <loc>https://vonxxghost.xyz/tags/%E6%BC%94%E5%87%BA/</loc>
     <lastmod>2026-09-29T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://vonxxghost.xyz/categories/home/</loc>
-    <lastmod>2026-04-20T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://vonxxghost.xyz/post/2026-04-20-%E6%88%91%E7%9A%84%E5%93%B2%E5%AD%A6%E4%BA%BA%E6%A0%BC%E7%AB%8B%E5%9C%BA/</loc>
     <lastmod>2026-04-20T00:00:00+00:00</lastmod>
